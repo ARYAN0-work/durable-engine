@@ -1,6 +1,6 @@
 import { eq } from "drizzle-orm";
 
-import { db } from "../db/connection.ts.js";
+import { db } from "../db/connection.js";
 import { workflowExecutions } from "../db/schema.js";
 
 // Infer database record types directly from our Drizzle schema
