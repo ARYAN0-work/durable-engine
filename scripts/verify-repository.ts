@@ -1,7 +1,7 @@
 import { randomUUID } from "node:crypto";
 import assert from "node:assert/strict";
 
-import { client } from "../src/db/connection.ts.js";
+import { client } from "../src/db/connection.js";
 
 import {
   saveWorkflowExecution,
