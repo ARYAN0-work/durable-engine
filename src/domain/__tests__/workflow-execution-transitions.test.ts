@@ -22,4 +22,16 @@ describe("canTransitionExecution", () => {
     expect(canTransitionExecution("RUNNING", "CANCELLED")).toBe(true);
   });
 
+  it("rejects COMPLETED to RUNNING", () => {
+    expect(canTransitionExecution("COMPLETED", "RUNNING")).toBe(false);
+  });
+  
+  it("rejects FAILED to COMPLETED", () => {
+    expect(canTransitionExecution("FAILED", "COMPLETED")).toBe(false);
+  });
+  
+  it("rejects CANCELLED to RUNNING", () => {
+    expect(canTransitionExecution("CANCELLED", "RUNNING")).toBe(false);
+  });
+
 });
